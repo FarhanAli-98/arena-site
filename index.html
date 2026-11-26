@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bina — Build and ship your mobile apps from your own Mac</title>
+<meta name="description" content="Bina builds your Android and iOS apps on your own Mac and sends them to Slack, Firebase, TestFlight and Google Play internal testing. Flutter, React Native, Expo, native Android and native iOS. The first 15 users get Bina free.">
+<meta property="og:title" content="Bina — your Mac builds and ships your mobile apps">
+<meta property="og:description" content="Android and iOS builds on your own Mac, delivered to your testers. Free for the first 15 users.">
+<meta property="og:image" content="assets/img/connections.jpg">
+<meta name="theme-color" content="#0b0e14">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="assets/img/icon.png" alt="" width="30" height="30"> Bina</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#security">Security</a>
+    <a href="#guides">Guides</a>
+    <a href="#faq">FAQ</a>
+    <a href="#support">Support</a>
+  </nav>
+  <a class="btn btn-small" href="#early">Claim a free spot</a>
+</header>
+
+<main>
+<!-- ============================== HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow reveal">For Android and iOS teams</p>
+    <h1 class="reveal">Your Mac builds your apps.<br><span class="accent">Your testers get them.</span></h1>
+    <p class="lead reveal">Bina turns the Mac on your desk into a build machine. It builds your Flutter, React Native, Expo,
+      native Android and native iOS apps and sends every build to Slack, Firebase, TestFlight and Google Play
+      internal testing. Your code and keys never leave your Mac.</p>
+    <div class="cta reveal">
+      <a class="btn" href="#early">Claim one of 15 free spots</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <p class="fine reveal">macOS 26 or later · Apple silicon and Intel · No cloud build minutes</p>
+  </div>
+
+  <!-- Animated pipeline: code → Bina → testers -->
+  <div class="pipeline reveal" aria-hidden="true">
+    <svg viewBox="0 0 560 360" class="flow">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#5b8cff" stop-opacity=".1"/><stop offset=".5" stop-color="#5b8cff"/><stop offset="1" stop-color="#5b8cff" stop-opacity=".1"/></linearGradient>
+      </defs>
+      <path id="p1" class="wire" d="M120 70 C 220 70, 200 180, 280 180"/>
+      <path id="p2" class="wire" d="M120 180 L 280 180"/>
+      <path id="p3" class="wire" d="M120 290 C 220 290, 200 180, 280 180"/>
+      <path id="q1" class="wire" d="M280 180 C 360 180, 340 50, 440 50"/>
+      <path id="q2" class="wire" d="M280 180 C 360 180, 350 135, 440 135"/>
+      <path id="q3" class="wire" d="M280 180 C 360 180, 350 225, 440 225"/>
+      <path id="q4" class="wire" d="M280 180 C 360 180, 340 310, 440 310"/>
+      <circle r="4" class="dot"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="4" class="dot"><animateMotion dur="2.6s" begin=".9s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="4" class="dot"><animateMotion dur="2.6s" begin="1.7s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+      <circle r="4" class="dot out"><animateMotion dur="2.4s" begin=".4s" repeatCount="indefinite"><mpath href="#q1"/></animateMotion></circle>
+      <circle r="4" class="dot out"><animateMotion dur="2.4s" begin="1.0s" repeatCount="indefinite"><mpath href="#q2"/></animateMotion></circle>
+      <circle r="4" class="dot out"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#q3"/></animateMotion></circle>
+      <circle r="4" class="dot out"><animateMotion dur="2.4s" begin="2.2s" repeatCount="indefinite"><mpath href="#q4"/></animateMotion></circle>
+    </svg>
+    <div class="node src" style="top:12%;left:0">GitHub</div>
+    <div class="node src" style="top:43%;left:0">Bitbucket</div>
+    <div class="node src" style="top:73%;left:0">Folder on your Mac</div>
+    <div class="node core"><img src="assets/img/icon.png" alt=""><span>Bina</span><small>builds · signs · checks</small></div>
+    <div class="node dst" style="top:8%;right:0">Slack</div>
+    <div class="node dst" style="top:32%;right:0">Firebase</div>
+    <div class="node dst" style="top:57%;right:0">TestFlight</div>
+    <div class="node dst" style="top:81%;right:0">Google Play</div>
+  </div>
+</section>
+
+<!-- ============================== STACKS -->
+<section class="stacks reveal">
+  <p>Works with the app you already have</p>
+  <ul>
+    <li>Flutter</li><li>React Native</li><li>Expo</li><li>Native Android · Kotlin / Java</li><li>Native iOS · Swift</li>
+  </ul>
+</section>
+
+<!-- ============================== SHOWCASE -->
+<section class="showcase">
+  <div class="tabs reveal" role="tablist">
+    <button class="tab active" data-shot="connections">Connections</button>
+    <button class="tab" data-shot="add-app">Add an app</button>
+    <button class="tab" data-shot="start-build">Start a build</button>
+    <button class="tab" data-shot="editor">Build settings</button>
+    <button class="tab" data-shot="mac-check">Mac check</button>
+  </div>
+  <div class="window reveal">
+    <div class="glow"></div>
+    <img id="shot" src="assets/img/connections.jpg" alt="Bina's Connections screen: GitHub, Bitbucket, Slack, Google Play, App Store Connect and Firebase tiles" width="1680" height="1093">
+  </div>
+  <p class="caption" id="caption">Connect your code and every place your builds go, from one screen.</p>
+</section>
+
+<!-- ============================== FEATURES -->
+<section id="features" class="section">
+  <h2 class="reveal">Everything a mobile team needs to ship test builds</h2>
+  <p class="sub reveal">No YAML to write, no cloud account, no build minutes. Bina sets itself up and explains every step in plain words.</p>
+
+  <div class="grid">
+    <article class="card reveal"><div class="ic">⌘</div><h3>Any Android or iOS app</h3>
+      <p>Flutter, React Native, Expo, native Android (Kotlin or Java) and native iOS (Swift). Bina looks at your project and picks the right build by itself.</p></article>
+    <article class="card reveal"><div class="ic">⑂</div><h3>GitHub, Bitbucket or a folder</h3>
+      <p>Connect with a read-only key and pick your app from a list, or point Bina at a git folder on your Mac. Bina can only read your code.</p></article>
+    <article class="card reveal"><div class="ic">✎</div><h3>Build what you are working on</h3>
+      <p>For apps in a folder on your Mac, build your current files, even changes you have not committed yet. Your branch and files are never touched.</p></article>
+    <article class="card reveal"><div class="ic">◫</div><h3>Ready-made builds, plus your own</h3>
+      <p>Every app starts with builds for testers and for the store. Add custom builds with your own steps before and after, when you need them.</p></article>
+    <article class="card reveal"><div class="ic">✓</div><h3>A check before every build</h3>
+      <p>Before a build starts, Bina checks the Mac's tools, your signing key, saved secrets and each connection, and tells you what to fix.</p></article>
+    <article class="card reveal"><div class="ic">?</div><h3>Failed builds, explained</h3>
+      <p>When a build fails, Bina reads the log and says why in one sentence, who can fix it and how: code, the Mac, or a setting.</p></article>
+    <article class="card reveal"><div class="ic">➤</div><h3>Sent where your testers are</h3>
+      <p>Slack (with the app file), Firebase App Distribution, TestFlight and Google Play internal testing, right after a good build.</p></article>
+    <article class="card reveal"><div class="ic">#</div><h3>Version numbers handled</h3>
+      <p>Build numbers only go up across all your builds, so phones and stores always accept the update. Bina sets them without changing your project.</p></article>
+    <article class="card reveal"><div class="ic">🔑</div><h3>Signing made simple</h3>
+      <p>Choose your Android key file and type its password; it goes to the Mac's Keychain. iOS signs with your App Store Connect key.</p></article>
+    <article class="card reveal"><div class="ic">/</div><h3>Start builds from Slack</h3>
+      <p>Type /bina in Slack to start a build. Results come back in the same channel, with who started it and the commit.</p></article>
+    <article class="card reveal"><div class="ic">⧉</div><h3>Check Permissions</h3>
+      <p>One click shows exactly what each connection may do, and warns when a key has more access than Bina needs.</p></article>
+    <article class="card reveal"><div class="ic">▣</div><h3>Step-by-step guides</h3>
+      <p>Every connection has a PDF guide with real screenshots and a red mark on the exact button to click.</p></article>
+    <article class="card reveal"><div class="ic">⌂</div><h3>One Mac, or your whole team</h3>
+      <p>Run everything on one Mac, or invite teammates with a link so they can start and download builds.</p></article>
+    <article class="card reveal"><div class="ic">◐</div><h3>Apple silicon and Intel</h3>
+      <p>One download for every Mac that runs macOS 26, from the newest M-series Macs to 2019–2020 Intel models.</p></article>
+    <article class="card reveal"><div class="ic">≡</div><h3>Menu bar at a glance</h3>
+      <p>See what is building and the last results from the menu bar, and start a build in one click.</p></article>
+    <article class="card reveal"><div class="ic">↺</div><h3>Builds that are easy to trust</h3>
+      <p>Every build uses the exact commit you picked. Bina warns if an app is signed with a different key than last time.</p></article>
+  </div>
+</section>
+
+<!-- ============================== HOW -->
+<section id="how" class="section how">
+  <h2 class="reveal">Up and running in about 15 minutes</h2>
+  <ol class="steps">
+    <li class="reveal"><span>1</span><div><h3>Install and set up the Mac</h3><p>Open Bina and click <b>Set Up Bina on This Mac</b>. It checks Xcode, Android Studio and the other tools your apps need, and shows how to add anything missing.</p></div><img src="assets/img/mac-check.jpg" alt="Bina checking the Mac's build tools" loading="lazy"></li>
+    <li class="reveal"><span>2</span><div><h3>Add your app</h3><p>Connect GitHub or Bitbucket with a read-only key, or choose a folder on your Mac. Bina finds the kind of app and sets up its builds.</p></div><img src="assets/img/add-app.jpg" alt="Adding an app from GitHub, Bitbucket or a folder" loading="lazy"></li>
+    <li class="reveal"><span>3</span><div><h3>Connect where builds go</h3><p>Slack, Firebase, TestFlight, Google Play: each one has a short guide and a <b>Check Permissions</b> button.</p></div><img src="assets/img/slack.jpg" alt="Connecting Slack in two steps" loading="lazy"></li>
+    <li class="reveal"><span>4</span><div><h3>Click Build Latest</h3><p>Bina checks everything first, builds, signs and sends the app to your testers. You get a message when it is there.</p></div><img src="assets/img/start-build.jpg" alt="Starting a build with Build Latest" loading="lazy"></li>
+  </ol>
+</section>
+
+<!-- ============================== SECURITY -->
+<section id="security" class="section security">
+  <div class="sec-text">
+    <h2 class="reveal">Your code and keys stay on your Mac</h2>
+    <ul class="checks">
+      <li class="reveal"><b>No cloud.</b> Builds run on your own Mac. Nothing is uploaded except to the services you connect.</li>
+      <li class="reveal"><b>Keys in the Keychain.</b> Tokens, signing passwords and API keys live in the macOS Keychain, never in files.</li>
+      <li class="reveal"><b>Least access.</b> Read-only keys for your code. Google Play is limited to internal testing; Bina refuses any other track.</li>
+      <li class="reveal"><b>You can see what each key may do.</b> Check Permissions flags keys with more access than needed.</li>
+      <li class="reveal"><b>Your app list stays private.</b> Each Mac keeps its own apps and settings.</li>
+    </ul>
+  </div>
+  <div class="sec-visual reveal"><img src="assets/img/google-play.jpg" alt="Google Play connection limited to testing tracks" loading="lazy"></div>
+</section>
+
+<!-- ============================== EARLY ACCESS -->
+<section id="early" class="section early">
+  <div class="early-card reveal">
+    <div class="badge">Early access</div>
+    <h2>The first 15 users get Bina free</h2>
+    <p>We are opening Bina to 15 teams first. You get the full app, every connection and every guide at no cost, and direct help from us while you set it up.</p>
+    <div class="spots" aria-label="15 free spots">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <ul class="perks">
+      <li>Bina for macOS (Apple silicon and Intel)</li>
+      <li>All features: every framework and every connection</li>
+      <li>Personal setup help by email</li>
+      <li>Your feedback shapes what we build next</li>
+    </ul>
+    <a class="btn btn-big" id="claim" href="#">Claim a free spot by email</a>
+    <p class="fine">We reply by email with the download and setup help. Spots are given in the order requests arrive.</p>
+  </div>
+</section>
+
+<!-- ============================== GUIDES -->
+<section id="guides" class="section">
+  <h2 class="reveal">Step-by-step guides</h2>
+  <p class="sub reveal">Real screenshots, with a red mark on the exact button to click. Also built into the app.</p>
+  <div class="guides">
+    <a class="guide reveal" href="guides/install-and-first-app.pdf">Install and first app</a>
+    <a class="guide reveal" href="guides/connect-github.pdf">Connect GitHub</a>
+    <a class="guide reveal" href="guides/connect-bitbucket.pdf">Connect Bitbucket</a>
+    <a class="guide reveal" href="guides/connect-slack.pdf">Connect Slack</a>
+    <a class="guide reveal" href="guides/connect-firebase.pdf">Connect Firebase</a>
+    <a class="guide reveal" href="guides/connect-google-play.pdf">Connect Google Play</a>
+    <a class="guide reveal" href="guides/connect-app-store-connect.pdf">Connect App Store Connect</a>
+    <a class="guide reveal" href="guides/android-signing-key.pdf">Android signing key</a>
+  </div>
+</section>
+
+<!-- ============================== FAQ -->
+<section id="faq" class="section faq">
+  <h2 class="reveal">Questions</h2>
+  <details class="reveal"><summary>What do I need?</summary><p>A Mac with macOS 26 or later (Apple silicon, or a 2019–2020 Intel Mac that runs macOS 26). Xcode for iOS apps and Android Studio for Android apps. Bina checks everything else for you.</p></details>
+  <details class="reveal"><summary>Does my code leave my Mac?</summary><p>No. Bina builds on your Mac. Finished builds go only to the services you connect: Slack, Firebase, TestFlight or Google Play.</p></details>
+  <details class="reveal"><summary>Can Bina publish my app to the store?</summary><p>No. For Google Play, Bina only uploads to internal testing and refuses every other track. For Apple, builds go to TestFlight; you decide what goes to the App Store.</p></details>
+  <details class="reveal"><summary>Which apps does it build?</summary><p>Flutter, React Native, Expo, native Android (Kotlin or Java) and native iOS (Swift). Other tools such as Capacitor or Kotlin Multiplatform can use custom build steps.</p></details>
+  <details class="reveal"><summary>macOS says it cannot check Bina the first time</summary><p>This early version is not yet notarized by Apple. Open System Settings → Privacy &amp; Security and click <b>Open Anyway</b> once. The install guide shows each click.</p></details>
+  <details class="reveal"><summary>What happens after the 15 free spots?</summary><p>We will tell early users about plans before anything changes, by email.</p></details>
+</section>
+
+<!-- ============================== SUPPORT -->
+<section id="support" class="section support">
+  <h2 class="reveal">Support</h2>
+  <p class="sub reveal">Stuck on a step or a failed build? Write to us. Include the screen or the message Bina shows, and we will help you fix it.</p>
+  <a class="mail reveal" id="support-mail" href="#">farhanalidev1@gmail.com</a>
+  <p class="fine reveal">Every message gets a personal reply.</p>
+</section>
+</main>
+
+<footer>
+  <span><img src="assets/img/icon.png" alt="" width="20" height="20"> Bina</span>
+  <span>Builds on your Mac. Ships to your testers.</span>
+  <span>© 2026 Bina</span>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
