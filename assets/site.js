@@ -12,10 +12,10 @@
     if (el.classList.contains('card') || el.classList.contains('guide')) el.style.transitionDelay = `${(i % 4) * 70}ms`;
     io.observe(el);
   });
-  // The 15 spots pop in one by one when the offer scrolls into view.
+  // The 100 spots pop in one by one when the offer scrolls into view.
   const early = document.querySelector('.early-card');
   if (early) {
-    early.querySelectorAll('.spots i').forEach((s, i) => { s.style.animationDelay = `${150 + i * 70}ms`; });
+    early.querySelectorAll('.spots i').forEach((s, i) => { s.style.animationDelay = `${150 + i * 14}ms`; });
     new IntersectionObserver(([e], o) => { if (e.isIntersecting) { early.classList.add('in'); o.disconnect(); } }, { threshold: 0.3 }).observe(early);
   }
 
@@ -46,12 +46,12 @@
   let n = 0;
   setInterval(() => { if (!auto || document.hidden) return; n = (n + 1) % tabs.length; show(tabs[n].dataset.shot); }, 5000);
 
-  // Email: support, and a ready-to-send request for one of the 15 free spots.
+  // Email: support, and a ready-to-send request for one of the 100 free spots.
   const to = ['farhanalidev1', 'gmail.com'].join('@');
   const support = document.getElementById('support-mail');
   support.href = `mailto:${to}?subject=${encodeURIComponent('Bina support')}`;
   const body = [
-    'Hi, I would like one of the 15 free Bina spots.', '',
+    'Hi, I would like one of the 100 free Bina spots. I am happy to share feedback.', '',
     'Name:', 'Company or team (optional):',
     'My apps are built with (Flutter / React Native / Expo / native Android / native iOS):',
     'Platforms (Android, iOS or both):',
