@@ -23,9 +23,9 @@
   const shots = {
     connections: ['connections.jpg', 'Connect your code and every place your builds go, from one screen.'],
     'add-app': ['add-app.jpg', 'Add an app from GitHub, Bitbucket or a folder on your Mac.'],
-    'start-build': ['start-build.jpg', 'One button: Build Latest. Bina checks everything first.'],
+    'start-build': ['start-build.jpg', 'One button: Build Latest. Arena checks everything first.'],
     editor: ['editor.jpg', 'Build settings in tabs. Developer options stay hidden until you need them.'],
-    'mac-check': ['mac-check.jpg', 'Bina checks your Mac and shows how to install anything missing.'],
+    'mac-check': ['mac-check.jpg', 'Arena checks your Mac and shows how to install anything missing.'],
   };
   const img = document.getElementById('shot');
   const caption = document.getElementById('caption');
@@ -49,9 +49,9 @@
   // Email: support, and a ready-to-send request for one of the 100 free spots.
   const to = ['farhanalidev1', 'gmail.com'].join('@');
   const support = document.getElementById('support-mail');
-  support.href = `mailto:${to}?subject=${encodeURIComponent('Bina support')}`;
+  support.href = `mailto:${to}?subject=${encodeURIComponent('Arena support')}`;
   const body = [
-    'Hi, I would like one of the 100 free Bina spots. I am happy to share feedback.', '',
+    'Hi, I would like one of the 100 free Arena spots. I am happy to share feedback.', '',
     'Name:', 'Company or team (optional):',
     'My apps are built with (Flutter / React Native / Expo / native Android / native iOS):',
     'Platforms (Android, iOS or both):',
@@ -59,6 +59,6 @@
     'Where builds should go (Slack, Firebase, TestFlight, Google Play):',
   ].join('\n');
   document.querySelectorAll('#claim, a[href="#early"].btn-small').forEach((a) => {
-    if (a.id === 'claim') a.href = `mailto:${to}?subject=${encodeURIComponent('Bina early access: free spot')}&body=${encodeURIComponent(body)}`;
+    if (a.id === 'claim') a.href = `mailto:${to}?subject=${encodeURIComponent('Arena early access: free spot')}&body=${encodeURIComponent(body)}`;
   });
 })();
