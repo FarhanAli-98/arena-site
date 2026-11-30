@@ -1,0 +1,8 @@
+{
+  "version": "0.5.7",
+  "url": "https://github.com/FarhanAli-98/arena-site/releases/download/v0.5.7/Arena-0.5.7.dmg",
+  "sha256": "0738f283b8ea6d71de3ba3101197cf60d3bb83933513ee058e5182cd5cb2b18d",
+  "notes": "Bina is now Arena: new name and icon, and Arena now updates itself. Failed builds are explained in plain words, and apps whose code moved keep building.",
+  "releaseUrl": "https://github.com/FarhanAli-98/arena-site/releases/tag/v0.5.7",
+  "minimumMacOS": "26.0"
+}
